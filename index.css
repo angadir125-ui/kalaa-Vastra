@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    background-color: #faf6ef;
+    color: #24141d;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-mono-tabular {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Subtle traditional Indian jaali filigree background pattern */
+.indian-jaali-bg {
+  background-image: url("data:image/svg+xml,%3Csvg width='72' height='72' viewBox='0 0 72 72' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23B8862D' stroke-width='0.65' stroke-opacity='0.14'%3E%3Cpath d='M36 4 L44 20 L60 28 L44 36 L36 52 L28 36 L12 28 L28 20 Z'/%3E%3Ccircle cx='36' cy='28' r='4'/%3E%3Cpath d='M0 72 L18 54 M72 72 L54 54 M0 0 L18 18 M72 0 L54 18'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+.indian-jaali-dark {
+  background-image: url("data:image/svg+xml,%3Csvg width='84' height='84' viewBox='0 0 84 84' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23D9AD5B' stroke-width='0.6' stroke-opacity='0.12'%3E%3Cpath d='M42 6 C49 20 64 26 78 42 C64 58 49 64 42 78 C35 64 20 58 6 42 C20 26 35 20 42 6 Z'/%3E%3Ccircle cx='42' cy='42' r='6'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

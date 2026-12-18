@@ -1,0 +1,6 @@
+{
+  "name": "Kalaa Vastra",
+  "description": "Kalaa Vastra in Vidyagiri, Bagalkote, Karnataka — artisanal Indian handloom weaves, heirloom sarees, and contemporary ethnic couture.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
